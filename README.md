@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |SUDHARSINI M | **Reg. No.:** |26008701 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |18.11.26 | **Batch / Section:** |26ODJ121 |
 
 ---
 
