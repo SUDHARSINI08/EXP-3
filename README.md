@@ -7,6 +7,7 @@
 ---
 
 ## AIM                  
+
  To control the status of the given lamp by using two–way switches. 
 APPARATUS REQUIRED:
 
@@ -43,24 +44,18 @@ switch2.
 •  Circuit is tested for all possible combination of switch positions.
 
 
-Direct connection:
-CIRCUIT DIAGRAM:
-<img width="1536" height="860" alt="WhatsApp Image 2026-10-25 at 12 54 10" src="https://github.com/user-attachments/assets/ed9bb210-8269-4be0-95be-fc0b3b0e3be4" />
-<img width="1920" height="1080" alt="Screenshot (16)" src="https://github.com/user-attachments/assets/5c0d990a-aec1-4c7b-bdce-dd42bded3e07" />
+Direct connection: CIRCUIT DIAGRAM: 
+<img width="1162" height="647" alt="image" src="https://github.com/user-attachments/assets/07d41647-4278-4d74-9e8d-1ae2a36d2748" />
 
 Tabulation:1
-<img width="1031" height="835" alt="WhatsApp Image 2026-10-25 at 12 48 15" src="https://github.com/user-attachments/assets/1ad146f0-a51d-4559-86e4-3237cd461925" />
+<img width="1600" height="1054" alt="image" src="https://github.com/user-attachments/assets/701710ce-c005-4b7e-a724-d7e610848409" />
 
-	
-Cross connection:
-CIRCUIT DIAGRAM:
-<img width="1536" height="874" alt="WhatsApp Image 2026-10-25 at 12 54 11" src="https://github.com/user-attachments/assets/db6e54af-fab8-4f82-a993-8ef41df3efa4" />
-<img width="1920" height="1080" alt="Screenshot (17)" src="https://github.com/user-attachments/assets/3af33f4c-8e98-45e5-99cb-acbefe65426d" />
+Cross connection: CIRCUIT DIAGRAM:
+<img width="1072" height="567" alt="image" src="https://github.com/user-attachments/assets/b60e205a-f1d0-4f7a-8aaf-57d2e7b57c80" />
 
 
 Tabulation:2
-<img width="1040" height="738" alt="WhatsApp Image 2026-10-25 at 12 53 18" src="https://github.com/user-attachments/assets/e4cfb572-3ebe-42ca-8daf-43ba0591e9db" />
-
+<img width="1600" height="1340" alt="image" src="https://github.com/user-attachments/assets/3f3f94f5-44b4-4915-b9c0-deaa24e7b813" />
 
 RESULT:
 Thus the staircase wiring is connected and tested.
